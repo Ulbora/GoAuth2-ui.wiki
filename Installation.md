@@ -18,4 +18,8 @@
    * when not set, defaults to: http://localhost:3001
 * SCHEME_DEFAULT (Default Scheme in none is found)
    * when not set, defaults to: http://
+* PORT (Default port for web application)
+   * when not set, defaults to: 8091
+
+
 
