@@ -7,4 +7,7 @@ GoAuth2-ui is the web application user interface for GoAuth2, a complete standal
 
 [Installation](https://github.com/Ulbora/GoAuth2-ui/wiki/Installation)
 
+[Using GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Administration)
+
+
 
