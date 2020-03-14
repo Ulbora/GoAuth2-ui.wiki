@@ -1,5 +1,4 @@
-
-
+[Home](https://github.com/Ulbora/GoAuth2-ui/wiki)
 
 [About GoAuth2-ui](https://github.com/Ulbora/GoAuth2-ui/wiki/About)
 
