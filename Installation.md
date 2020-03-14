@@ -1,4 +1,4 @@
-## Installing GoAuth2-ui
+# Installing GoAuth2-ui
 
 ### Compile GoAuth2
 1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2-ui/wiki/Cross-Compile-GoAuth2-ui)
@@ -7,3 +7,4 @@
    * static folder
 
 ---
+### Set Environment Variables
