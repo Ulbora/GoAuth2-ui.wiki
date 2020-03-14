@@ -1,1 +1,1 @@
-Coming soon
+## Installing GoAuth2-ui
