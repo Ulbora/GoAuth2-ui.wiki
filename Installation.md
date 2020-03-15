@@ -2,6 +2,7 @@
 
 ### Docker Installation
 If you would like to install on Docker:
+https://hub.docker.com/r/ulboralabs/goauth2-ui
 
 ```
 docker pull ulboralabs/goauth2-ui
