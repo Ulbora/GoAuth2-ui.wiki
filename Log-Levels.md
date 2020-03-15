@@ -33,7 +33,7 @@ Response:
 ```
 Method: POST
 
-URL: http://localhost:3000/rs/loglevel
+URL: http://localhost:8091/rs/loglevel
 ```
 
 Request headers Example:
@@ -61,7 +61,7 @@ Response:
 ```
 Method: POST
 
-URL: http://localhost:3000/rs/loglevel
+URL: http://localhost:8091/rs/loglevel
 ```
 
 Request headers Example:
@@ -89,7 +89,7 @@ Response:
 ```
 Method: POST
 
-URL: http://localhost:3000/rs/loglevel
+URL: http://localhost:8091/rs/loglevel
 ```
 
 Request headers Example:
