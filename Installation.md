@@ -20,6 +20,8 @@
    * when not set, defaults to: http://
 * PORT (Default port for web application)
    * when not set, defaults to: 8091
+* LOGGING_KEY (key for access to log lever REST service)
+  * when not set, defaults to: 45sdbb2345
 
 
 
